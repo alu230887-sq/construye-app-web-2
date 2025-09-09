@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> <!-- Head es quien incluye metadatos que es la configuracion de Sitio -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Práctica # 1 SGP</title> <!-- Este es el titulo -->
+</head>
+<body>
+<header>
+<h1>Bienvenidos a mi Sitio Web</h1> <!-- hi al h6 son encabezados-->
+<h1>Sitio Web para top 5 de libros y películas favoritas</h1>
+</header>
+<p>Esta es una página de HTML como ejemplo de la práctica # 1</p>
+<h2>Contenido del Sitio</h2>
+<p>Creado por luna leilany melendez espindola.</p> <!-- <p> parrafo -->
+<div>
+<!-- División espacios para ajustar contenido-->
+<h2>top 5 de libros favoritos</h2> <!-- h2 es un encabezado-->
+<ol type="a"> <!--Lista Ordenada comenzando con letras -->
+<li>1.-Mujercitas</li><!--Elemento de Lista→
+
+<li>2.-La cabaña</li>
+
+<li>3.-Bajo la misma estrella</li>
+
+<li>4.-Yo antes de ti</li>
+
+
+<li>5.-Eva</li>
+
+</ol>
+<h2>top 5 de peliculas favoritas</h2> <!-- h2 
+<ol type="a"> <!--Lista Ordenada comenzando con letras -->
+<li>1.-la bella y la bestia</li>
+<li>2.-El regreso de mery poppins</li>
+
+<li>3.-malefica</li>
+
+<li>4.-La cenicienta</li>
+
+<li>5.-Raya el ultimo dragon</li>
+
+</ol>
+
+</div>
+<footer> <!-- Este es el pie de página-->
+<h4> 08 de Septiembre de 2025</h4>
+&#169; Mi Práctica, Todos los derechos reservados
+</footer>
+</body>
+</html>

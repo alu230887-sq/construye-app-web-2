@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ejercicio html etiquetas de texto básicas</title>
+oneta charset="utf-8"/>
+</head>
+<header>
+<h1>Construye Aplicaciones leb</h1>
+<h1>Sitio Web para Biografia</h1>
+</header>
+<body>
+<h1>Biografía de Miguel Hidalgo y Costilla </h1>
+<p><strong>Miguel Hidalgo y Costilla </strong>.fue un  </strong>insurgente </strong> y  </strong>sacerdote </strong> mexicano. Nació el 8 de mayo de 1753 en la hacienda de San Diego de Corralejo, Pénjamo, Guanajuato. Cursó estudios en el Colegio de San Nicolás, Valladolid (actual Morelia), del que llegó a ser rector.</p>
+<p>Sacerdote culto y de avanzadas ideas que había trabajado, desde su parroquia en la población de Dolores, por mejorar las condiciones de vida de los feligreses, Miguel Hidalgo se integró activamente en los círculos que cuestionaban el estatus colonial y conspiraban para derrocar al virrey español. <p>
+
+<h2>Estudios y vida personal</h2>
+<p>Perteneciente a una acomodada familia criolla, era el segundo de los cuatro hijos de don Cristóbal Hidalgo y Costilla, administrador de la hacienda de San Diego Corralejo, y de doña Ana María Gallaga Mandarte.</p>
+<p>A los 12 años se trasladó a la ciudad mexicana de Valladolid (actual Morelia), donde realizó sus estudios en el Colegio de San Nicolás; marchó luego a la Ciudad de México para cursar estudios superiores. En 1773 se graduó como bachiller en filosofía y teología, y obtuvo por oposición una cátedra en el mismo Colegio de San Nicolás.<p>
+<p>Durante los años siguientes realizó una brillante carrera académica que culminaría en 1790, cuando fue nombrado rector del Colegio de San Nicolás.<p>
+<h2>El Grito de Dolores</h2>
+<p>Desde 1808 Miguel Domínguez, el corregidor de Querétaro, había promovido la formación de un congreso americano y era partidario de una gobernación autónoma. En 1810 se reunían en torno a él varias personas que conspiraban contra la autoridad virreinal con el pretexto de una tertulia literaria. En las reuniones de Querétaro participaban criollos importantes, entre los que se contaban el propio corregidor y su esposa, Josefa Ortiz de Domínguez; Ignacio Allende, un oficial y pequeño terrateniente; y Juan Aldama, también oficial. Miguel Hidalgo llegó a Querétaro invitado por Allende a principios de septiembre de 1810.Fernando VII, que en ese momento se encontraba preso de Napoleón, y en último caso lograr la independencia.</p>
+<p>Los conjurados planeaban levantarse en armas contra el virrey de Nueva España el
+primero de octubre de 1810, pero fueron descubiertos a mediados de septiembre.
+Hidalgo y algunos otros conspiradores lograron ponerse a salvo gracias al aviso de
+Josefa Ortiz de Dominguez y se trasladaron a Querétaro, donde Hidalgo se reunió
+con Ignacio Allende.<p>
+
+<p>El 16 de septiembre de 1810, Hidalgo enarboló un estandarte con la imagen de
+Nuestra Senora de Guadalupe, patrona de Mexico, en el que se podía leer: "Viva la
+religión. Viva nuestra madre Santísima de Guadalupe. Viva Fernando VII. Viva la
+América y muera el mal gobierno". Hidalgo lanzaba asi el llamado Grito de Dolores,
+que supuso el inicio de la revuelta; junto con Allende, consiguió reunir un ejercito
+formado por mas de 40.000 miembros.</p>
+
+<p>El 21 de septiembre, el ejercito de Hidalgo y Allende capturo Celaya, por lo que
+Hidalgo fue nombrado capitan general del Ejercito Libertador e Ignacio Allende fue
+ascendido a teniente general. El obispo electo de Michoacan publicó un edicto el 24 de
+septiembre en el que eran excomulgados Hidalgo, Allende, Aldama y Abasolo.
+Seguidamente tomo las ciudades de Salamanca, Irapuato y Silao, hasta llegar a Guanajuato.<p>
+
+<p>El 17 de noviembre Hidalgo se encamino hacia Valladolid con siete mil hombres de
+caballería y doscientos cuarenta infantes, todos mal armados, entrando el 26 en
+Guadalajara, pero no logro llegar a la ciudad de Mexico. En Guadalajara, Hidalgo
+expidió una declaración de independencia y formó un gobierno provisional; además
+decreto la abolición de la esclavitud, la supresion de los tributos pagados por los
+indigenas a la Corona y la restitucion de las tierras usurpadas por las haciendas. A
+finales de ano había perdido ya Guanajuato y Valladolid.<p>
+<h2>La derrota</h2>
+
+<p>El 11 de enero de 1811 fue derrotado cerca de Guadalajara por un contingente de
+soldados realistas. Hidalgo huyo hacia Aguascalientes y Zacatecas, con la intencion de
+llegar a Estados Unidos para buscar apoyos a su causa, pero fue traicionado por
+Ignacio Elizondo y capturado en las Norias de Acatita de Bajan el 21 de mayo de 1811.
+Conducido a Chihuahua, Hidalgo fue juzgado en consejo de guerra y condenado a
+muerte. Lo degradaron como sacerdote y lo fusilaron en la manana del 30 de julio de
+1811. Su cabeza, junto con la de Allende y otros insurgentes, se exhibio como castigo
+en la alhóndiga de Granaditas de Guanajuato.<p>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> <!-- Head es quien incluye metadatos que es la configuracion de Sitio -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Práctica # 1 SGP</title> <!-- Este es el titulo -->
+</head>
+<body>
+<header>
+<h1>Bienvenidos a mi sitio Web</h1> <!-- hi al h6 son encabezados-->
+<h1>Sitio Web para Datos personales</h1>
+</header>
+
+<h2>Contenido del Sitio</h2>
+<p>Creado por luna leilany melendez espindola.</p> <!-- <p> parrafo -->
+<div>
+<!-- División espacios para ajustar contenido-->
+<title>Datos personales</title> 
+<ol type="a"> <!--Lista Ordenada comenzando con letras -->
+<li>Nombre : luna </li><!--Elemento de Lista→
+<h2>Apellidos</h2> 
+<li>Paterno: Melendez </li>
+<li>Materno : Espindola </li>
+<li>edad: 16 </li>
+<li> fecha de nacimiento: 11 de septiembre</li>
+
+</ol>
+<ol type="a">
+<h2>Pasatiempos</h2> 
+<li> 1.-Escuchar musica </li>
+<li> 2.- Coser y diseñar </li>
+<li> 3.- Escuchar podtcast de superacion personal</li>
+</ol>
+
+</div>
+<footer> <!-- Este es el pie de página-->
+<h4> 08 de Septiembre de 2025</h4>
+&#169; Mi Práctica, Todos los derechos reservados
+</footer>
+</body>
+</html>

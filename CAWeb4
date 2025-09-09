@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> <!-- Head es quien incluye metadatos que es la configuracion de Sitio -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Práctica # 1 SGP</title> <!-- Este es el titulo -->
+</head>
+<body>
+<header>
+<h1>Bienvenidos a mi Sitio Web</h1> <!-- hi al h6 son encabezados-->
+<h1>Sitio Web para top 5 de libros y películas favoritas</h1>
+</header>
+<p>Esta es una página de HTML como ejemplo de la práctica # 1</p>
+<h2>Contenido del Sitio</h2>
+<p>Creado por luna leilany melendez espindola.</p> <!-- <p> parrafo -->
+<div>
+<!-- División espacios para ajustar contenido-->
+<h2>top 5 de libros favoritos</h2> <!-- h2 es un encabezado-->
+<ol type="a"> <!--Lista Ordenada comenzando con letras -->
+<li>1.-Mujercitas</li><!--Elemento de Lista→
+<img src="mujercitas.jpg" width="250px" alt="">
+<li>2.-La cabaña</li>
+<img2 src="cabaña.jpg" width="250px" alt="">
+<li>3.-Bajo la misma estrella</li>
+<img src="estrella.jpg" width="250px" alt="">
+<li>4.-Yo antes de ti</li>
+<img src="yo antes.jpg" width="250px" alt="">
+<li>5.-Eva</li>
+<img src="eva.jpg" width="250px" alt="">
+</ol>
+<h2>top 5 de peliculas favoritas</h2> <!-- h2 
+<ol type="a"> <!--Lista Ordenada comenzando con letras -->
+<li>1.-la bella y la bestia</li><!--Elemento de Lista→
+<li>2.-El regreso de mery poppins</li>
+<img2 src="cabaña.jpg" width="250px" alt="">
+<li>3.-malefica</li>
+<img src="estrella.jpg" width="250px" alt="">
+<li>4.-La cenicienta</li>
+<img src="yo antes.jpg" width="250px" alt="">
+<li>5.-Raya el ultimo dragon</li>
+<img src="eva.jpg" width="250px" alt="">
+</ol>
+
+</div>
+<footer> <!-- Este es el pie de página-->
+<h4> 08 de Septiembre de 2025</h4>
+&#169; Mi Práctica, Todos los derechos reservados
+</footer>
+</body>
+</html>
